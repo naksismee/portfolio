@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ananya Nakai is a software engineering student in Sydney building web apps and exploring applied AI.">
+  <meta name="theme-color" content="#0a2547">
+  <title>Ananya Nakai | Software Engineering Portfolio</title>
+  <link rel="icon" href="./assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/ocean-dusk.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./surf.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#intro">Skip to introduction</a>
+
+  <section class="ocean" id="top" aria-labelledby="name">
+    <div class="ocean-photo" aria-hidden="true">
+      <img class="dusk-photo" src="./assets/ocean-dusk.webp" alt="" width="1440" height="960" fetchpriority="high">
+      <img class="tide-photo" src="./assets/ocean-dusk.webp" alt="" width="1440" height="960">
+    </div>
+    <canvas class="surf-canvas" aria-hidden="true"></canvas>
+    <img class="surf-texture" src="./assets/surf-foam.webp" alt="" hidden>
+    <header class="masthead">
+      <div class="wrap masthead-inner">
+        <a class="monogram" href="#top" aria-label="Ananya Nakai, home">an<span>.</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#intro">About</a>
+          <a href="#dashboard">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="resume-link" href="./assets/Ananya-Nakai-Resume.pdf">Résumé</a>
+      </div>
+    </header>
+    <div class="hero-type wrap">
+      <h1 id="name"><span>Ananya</span> <em>Nakai</em></h1>
+    </div>
+    <p class="micro hero-role wrap">Software Engineering · University of Sydney</p>
+    <a class="scroll-control" href="#shore">Scroll to shore <span aria-hidden="true"></span></a>
+    <button class="motion-control" type="button" hidden>Pause waves</button>
+  </section>
+
+  <main id="main">
+    <div class="shore" id="shore">
+      <div class="shore-arrival" aria-hidden="true">
+        <img src="./assets/beach-sand.webp" alt="" width="1440" height="960">
+      </div>
+      <section class="intro wrap" id="intro" aria-labelledby="intro-title">
+        <div>
+          <p class="micro section-label">About me</p>
+          <h2 id="intro-title">As adaptable<br>as <em>water.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>I’m Ananya, a software engineering student at the University of Sydney. I build web apps, explore applied AI, and care about making software easy to use.</p>
+          <p>I like projects that make me learn something new along the way, whether that’s working out how to split household chores fairly or finding patterns in a messy file of error logs.</p>
+        </div>
+      </section>
+
+      <section class="profile wrap" aria-labelledby="profile-title">
+        <figure class="portrait">
+          <div class="portrait-image" data-reveal>
+            <img src="./assets/ananya-nakai.jpg" width="1000" height="981" alt="Portrait of Ananya Nakai" loading="lazy">
+          </div>
+        </figure>
+        <div class="profile-copy">
+          <p class="micro section-label">My experience</p>
+          <h2 id="profile-title">What I’ve been <em>working on.</em></h2>
+          <dl class="profile-list">
+            <div><dt>Software Engineering (Honours)</dt><dd>University of Sydney</dd></div>
+            <div><dt>AI/ML Intern</dt><dd>Metacube · Jan–Mar 2026</dd></div>
+            <div><dt>Engineering Peer Mentor</dt><dd>University of Sydney · 2024–2025</dd></div>
+          </dl>
+          <a class="inline-link" href="./assets/Ananya-Nakai-Resume.pdf">View my résumé</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="recognition" id="achievements" aria-labelledby="recognition-title">
+      <div class="wrap">
+        <h2 id="recognition-title">Achievements</h2>
+        <div class="recognition-grid">
+          <article><p class="micro">Hackathon · 2025</p><h3>Second place</h3><p>SoftSoc &amp; SparkSoc Hackathon</p></article>
+          <article><p class="micro">University of Sydney</p><h3>Sydney Scholars India Scholarship</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="beach-frame">
+        <div class="beach-scene">
+          <img class="beach-photo" src="./assets/beach-sand.webp" alt="" width="1440" height="960" loading="lazy">
+          <a class="project-shell project-shell-roomies" href="#roomies-project" data-project-shell>
+            <span class="shell-art" aria-hidden="true"></span>
+            <span class="shell-label">Roomies</span>
+          </a>
+          <a class="project-shell project-shell-logs" href="#logs-project" data-project-shell>
+            <span class="shell-art" aria-hidden="true"></span>
+            <span class="shell-label">AI Log Analyzer</span>
+          </a>
+        </div>
+        <div class="beach-ui wrap">
+          <div class="beach-title">
+            <h2 id="work-title">Projects on the beach.</h2>
+            <p>Pick up a shell to explore a project.</p>
+          </div>
+          <a class="beach-dashboard" href="#dashboard">Project dashboard</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard wrap" id="dashboard" aria-labelledby="dashboard-title">
+      <div class="section-heading">
+        <h2 id="dashboard-title">Project dashboard.</h2>
+        <a class="inline-link" href="#work">Back to the shells</a>
+      </div>
+      <div class="projects">
+        <article class="project" id="roomies-project">
+          <div class="project-art roomies-art" aria-hidden="true">
+            <div class="roomies-sample">
+              <img class="roomies-wordmark" src="./assets/roomies.png" alt="" loading="lazy">
+              <div class="roomies-welcome"><span>Our little home</span><img src="./assets/roomies-house.png" alt="" loading="lazy"></div>
+              <div class="chore"><span class="chore-mark">✓</span><span>Kitchen clean-up</span><b>Ananya</b></div>
+              <div class="chore"><span class="chore-mark">○</span><span>Take out recycling</span><b>Alex</b></div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <p class="micro section-label">Personal project · React &amp; Node.js</p>
+            <h3 id="roomies-title">Roomies</h3>
+            <p>I built a household planner that splits recurring chores by estimated effort and makes it easy to see whose turn is next.</p>
+            <div class="project-links">
+              <a class="solid-link" href="https://naksismee.github.io/roomies/">Try Roomies</a>
+              <a class="inline-link" href="https://github.com/naksismee/roomies">Source code</a>
+            </div>
+          </div>
+        </article>
+        <article class="project" id="logs-project">
+          <div class="project-art logs-art" aria-hidden="true">
+            <div class="logs-sample">
+              <div class="logs-header"><span>Log Analyzer</span><span>Sample results</span></div>
+              <div class="log-row"><b>24×</b><span>Database connection timeout</span></div>
+              <div class="log-row"><b>11×</b><span>Authentication failed</span></div>
+              <div class="log-row"><b>06×</b><span>Request retry limit reached</span></div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <p class="micro section-label">Internship project · Python &amp; FastAPI</p>
+            <h3 id="logs-title">AI Log Analyzer</h3>
+            <p>I worked on issue matching, summaries, and a dashboard for a prototype that groups similar errors and helps developers decide where to start investigating.</p>
+            <div class="project-links">
+              <a class="solid-link" href="https://github.com/naksismee/Ai_Log#readme">Demo instructions</a>
+              <a class="inline-link" href="https://github.com/naksismee/Ai_Log">Source code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-frame">
+      <button class="dialog-close" type="button" autofocus>Close</button>
+      <div class="dialog-project"></div>
+    </div>
+  </dialog>
+
+  <footer class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <h2>Let’s <em>connect.</em></h2>
+      <div class="contact-links" aria-label="Contact links">
+        <a href="mailto:ananya.nakai22@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/ananya-nakai/">LinkedIn</a>
+        <a href="https://github.com/naksismee">GitHub</a>
+      </div>
+      <a class="back-link" href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
